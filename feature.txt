@@ -1,1 +1,1 @@
-valami másik új tulajdonság
+most a feature ágon írunk bele valamit
